@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+<div class="main">
+    <div class="navbar" >
+        <div class="logo">
+            <p>Portfolio.</p>
+        </div>
+        <div class="items">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#aboutme">About Me</a></li>
+                <li><a href="#education-headlineid">Education</a></li>
+                <li><a href="#contactid">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="info" id="home">
+        <p class="information">
+            <span>Hello,It's Me<br>
+            Arman Siddiqui<br>
+            And I'm a </span> Frontend Developer<br>
+        </p>
+        <img class="img" src="IMG_3533.png" alt="img1">
+
+    </div>
+
+    <div class="aboutme" id="aboutme">
+        <div><img class="img2" src="IMG_3533.png" alt="img2"></div>
+
+        <div class="aboutmeinfo">
+            <p>About Me<br>
+                Frontend Developer!<br><br>
+            </p>
+            <p id="aboutmetxt">
+                I am a passionate Frontend Developer with a strong <br>
+                foundation in HTML, CSS, and JavaScript. I enjoy turning<br>
+                ideas into visually appealing, user-friendly, and responsive<br>
+                web experiences. With a focus on clean code and modern <br>
+                design practices, I strive to create websites that are both<br>
+                functional and engaging.<br>
+            </p>
+        </div>
+    </div>
+    
+    <div class="edu-container">
+        <div id="education-headlineid" class="education-headline">Education</div>
+        <div class="cards">
+        <div class="school">
+            <p id="schinfo1"><i class="fa-solid fa-school"></i><br><span>School</span></p>
+            <p class="schinfo2">
+            • M.J.D. High School 
+            SSC
+            June 2009 - March 2020<br>
+            Percentage - 60%</p>
+        </div>
+        
+        <div class="jcollege">
+            <p id="jcollegeinfo1"><i class="fa-solid fa-building-columns"></i><br><span>Juniour College</span></p>
+            <P class="jcollegeinfo2">
+            • Sheth Anandilal Podar College
+            HSC
+            August 2020 - March 2022 <br>
+            Percentage - 62%
+            </P>
+        </div>
+        <div class="degcollege">
+            <p id="deginfo1"><i class="fa-solid fa-user-graduate"></i><br><span> College</span></p>
+            <p class="deginfo2">
+            • G.P.M. Degree College 
+            Bachelor of Computer
+            Applications
+            August 2022 - March 2025 <br>
+            CGPA - 6.58</p>
+        </div>
+        </div>
+    </div>
+
+    <div class="contact-container" >
+        <p id="contactid"><span>Contact </span> Me!</p>
+        <form action="">
+            <div class="inputs">
+            <div class="top2">
+            <input type="text" placeholder=" Full Name">
+            <input type="email" placeholder=" Email Address">
+            </div>
+            <div class="bottom2">
+            <input type="number" placeholder=" Mobile Number">
+            <input type="text" placeholder=" Email Subject">
+            </div>
+            
+            <div class="lastinput">
+            <input type="text" placeholder=" Your Messege">
+            </div>
+        </div>
+        </form>
+            <button id="btn">Send Messege</button>
+        
+    </div>
+</div>
+
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
